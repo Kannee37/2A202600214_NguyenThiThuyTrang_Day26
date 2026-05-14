@@ -1,0 +1,6 @@
+fastmcp
+pydantic
+pydantic[email]
+sqlalchemy
+python-dotenv
+pytest
